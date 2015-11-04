@@ -1,6 +1,4 @@
-Welcome to the sniffer wiki!
-
-In the following image, each node is a student, each edge shows how much copy has been done between two students. Thicker the edge, larger the copy. There are n files matching if there are n edges between two students.
+In the following image, each node represent a directory (or a student/person), each edge shows how much similar material exists between two nodes. Thicker the edge, larger the similarity. If there are n files similar to each other then there are n edges between two nodes.
 
 ![](https://github.com/dilawar/sniffer/blob/master/docs/images/copy_all.jpg)
 
