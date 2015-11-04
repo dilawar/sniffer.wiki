@@ -1,0 +1,3 @@
+I wrote this little application to check plagiarism in assignments which turns out to be embarrassingly [quite high](https://dilawarnotes.wordpress.com/2013/12/16/how-much-cheating-students-of-iit-bombay-do-in-their-assignement-some-data-from-electrical-department/). It has some capabilities to check similarities in pdf files also.
+
+You can think of it as a poor man's (read teaching assistant) [MOSS](https://theory.stanford.edu/~aiken/moss/). It is perhaps not as good or fast as MOSS but I have had great success with it as a teaching assistant.
